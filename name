@@ -1,0 +1,6 @@
+git clone https://github.com/imcreed13-png/ImCreed.git
+cd ImCreed
+# положите рядом index.html, styles.css, script.js
+git add .
+git commit -m "feat: minimal peach portfolio"
+git push
